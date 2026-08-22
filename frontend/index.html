@@ -1,0 +1,983 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <meta
+        name="description"
+        content="GlobeTrotter - Empowering Personalized Travel Planning"
+    >
+
+    <title>GlobeTrotter | Personalized Travel Planning</title>
+
+    <!-- Google Font -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+    <link
+        href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap"
+        rel="stylesheet"
+    >
+
+    <!-- Our CSS -->
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <!-- =========================================
+         BACKGROUND LIGHTING
+    ========================================== -->
+
+    <div class="background-effects">
+        <div class="orb orb-purple"></div>
+        <div class="orb orb-blue"></div>
+        <div class="orb orb-cyan"></div>
+
+        <div class="grid-overlay"></div>
+    </div>
+
+
+    <!-- =========================================
+         NAVBAR
+    ========================================== -->
+
+    <header class="navbar">
+
+        <a href="#" class="brand">
+
+            <span class="brand-logo">
+                ✦
+            </span>
+
+            <span class="brand-name">
+                Globe<span>Trotter</span>
+            </span>
+
+        </a>
+
+
+        <nav class="nav-links">
+
+            <a href="#dashboard">
+                Dashboard
+            </a>
+
+            <a href="#trips">
+                My Trips
+            </a>
+
+            <a href="#discover">
+                Discover
+            </a>
+
+            <a href="#safety">
+                Safety
+            </a>
+
+        </nav>
+
+
+        <div class="nav-actions">
+
+            <button
+                class="btn btn-ghost"
+                id="loginBtn"
+            >
+                Log in
+            </button>
+
+            <button
+                class="btn btn-primary"
+                id="signupBtn"
+            >
+                Get Started
+            </button>
+
+        </div>
+
+    </header>
+
+
+    <!-- =========================================
+         MAIN
+    ========================================== -->
+
+    <main>
+
+
+        <!-- =====================================
+             HERO SECTION
+        ====================================== -->
+
+        <section class="hero" id="dashboard">
+
+
+            <!-- HERO CONTENT -->
+
+            <div class="hero-content">
+
+                <div class="status-badge">
+
+                    <span class="status-dot"></span>
+
+                    SMART TRAVEL PLANNING
+
+                </div>
+
+
+                <h1>
+
+                    Plan the trip
+
+                    <span>
+                        you'll never forget.
+                    </span>
+
+                </h1>
+
+
+                <p class="hero-description">
+
+                    Create personalized multi-city itineraries,
+                    discover amazing places, manage your budget,
+                    visualize your journey and stay prepared —
+                    all in one intelligent travel platform.
+
+                </p>
+
+
+                <div class="hero-actions">
+
+                    <button
+                        class="btn btn-primary btn-large"
+                        id="planTripBtn"
+                    >
+
+                        ✦ Plan My Trip
+
+                    </button>
+
+
+                    <button
+                        class="btn btn-outline btn-large"
+                        id="exploreBtn"
+                    >
+
+                        Explore Destinations
+                        <span>→</span>
+
+                    </button>
+
+                </div>
+
+
+                <!-- HERO MINI STATS -->
+
+                <div class="hero-stats">
+
+                    <div class="stat">
+
+                        <strong>
+                            Multi-City
+                        </strong>
+
+                        <span>
+                            Plan every stop
+                        </span>
+
+                    </div>
+
+
+                    <div class="stat">
+
+                        <strong>
+                            Smart Budget
+                        </strong>
+
+                        <span>
+                            Track every expense
+                        </span>
+
+                    </div>
+
+
+                    <div class="stat">
+
+                        <strong>
+                            Offline Safety
+                        </strong>
+
+                        <span>
+                            Travel with confidence
+                        </span>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+
+            <!-- =================================
+                 TRIP PREVIEW
+            ================================== -->
+
+            <div class="hero-visual">
+
+                <div class="visual-glow"></div>
+
+
+                <div class="trip-card">
+
+
+                    <!-- CARD TOP -->
+
+                    <div class="trip-card-top">
+
+                        <div>
+
+                            <span class="tiny-label">
+                                UPCOMING JOURNEY
+                            </span>
+
+                            <h3>
+                                European Escape
+                            </h3>
+
+                        </div>
+
+
+                        <span class="planning-badge">
+                            Planning
+                        </span>
+
+                    </div>
+
+
+                    <!-- ROUTE -->
+
+                    <div class="route">
+
+                        <div class="city">
+
+                            <span class="city-dot"></span>
+
+                            <div>
+
+                                <strong>
+                                    Paris
+                                </strong>
+
+                                <small>
+                                    France
+                                </small>
+
+                            </div>
+
+                        </div>
+
+
+                        <div class="flight-line">
+
+                            <span>
+                                ✈
+                            </span>
+
+                        </div>
+
+
+                        <div class="city">
+
+                            <span class="city-dot"></span>
+
+                            <div>
+
+                                <strong>
+                                    Rome
+                                </strong>
+
+                                <small>
+                                    Italy
+                                </small>
+
+                            </div>
+
+                        </div>
+
+                    </div>
+
+
+                    <!-- TRIP INFORMATION -->
+
+                    <div class="trip-info">
+
+
+                        <div>
+
+                            <span>
+                                DATES
+                            </span>
+
+                            <strong>
+                                12 — 20 JUN
+                            </strong>
+
+                        </div>
+
+
+                        <div>
+
+                            <span>
+                                STOPS
+                            </span>
+
+                            <strong>
+                                04 CITIES
+                            </strong>
+
+                        </div>
+
+
+                        <div>
+
+                            <span>
+                                BUDGET
+                            </span>
+
+                            <strong>
+                                ₹85,000
+                            </strong>
+
+                        </div>
+
+
+                    </div>
+
+
+                    <!-- PROGRESS -->
+
+                    <div class="trip-progress">
+
+                        <div class="progress-heading">
+
+                            <span>
+                                Trip planning
+                            </span>
+
+                            <strong>
+                                72%
+                            </strong>
+
+                        </div>
+
+
+                        <div class="progress-bar">
+
+                            <span></span>
+
+                        </div>
+
+                    </div>
+
+
+                    <!-- MINI TAGS -->
+
+                    <div class="trip-tags">
+
+                        <span>
+                            ✈ Flight
+                        </span>
+
+                        <span>
+                            🏨 Stay
+                        </span>
+
+                        <span>
+                            📍 4 Stops
+                        </span>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+        </section>
+
+
+
+        <!-- =====================================
+             FEATURES
+        ====================================== -->
+
+        <section class="section" id="trips">
+
+
+            <div class="section-heading">
+
+                <span class="section-label">
+                    ONE PLATFORM
+                </span>
+
+                <h2>
+
+                    Everything your journey
+
+                    <span>
+                        needs.
+                    </span>
+
+                </h2>
+
+                <p>
+                    From your first destination idea to the
+                    final day of your trip.
+                </p>
+
+            </div>
+
+
+            <div class="feature-grid">
+
+
+                <!-- FEATURE 1 -->
+
+                <article class="feature-card">
+
+                    <div class="feature-icon">
+                        ✈
+                    </div>
+
+                    <span class="feature-number">
+                        01
+                    </span>
+
+                    <h3>
+                        Build Your Itinerary
+                    </h3>
+
+                    <p>
+                        Add cities, travel dates, stops and
+                        activities to create your personalized
+                        multi-city journey.
+                    </p>
+
+                    <button class="feature-link">
+                        Create itinerary →
+                    </button>
+
+                </article>
+
+
+                <!-- FEATURE 2 -->
+
+                <article class="feature-card">
+
+                    <div class="feature-icon">
+                        ⌕
+                    </div>
+
+                    <span class="feature-number">
+                        02
+                    </span>
+
+                    <h3>
+                        Discover Places
+                    </h3>
+
+                    <p>
+                        Search destinations and activities
+                        by region, interest, duration and cost.
+                    </p>
+
+                    <button class="feature-link">
+                        Explore destinations →
+                    </button>
+
+                </article>
+
+
+                <!-- FEATURE 3 -->
+
+                <article class="feature-card">
+
+                    <div class="feature-icon">
+                        ₹
+                    </div>
+
+                    <span class="feature-number">
+                        03
+                    </span>
+
+                    <h3>
+                        Control Your Budget
+                    </h3>
+
+                    <p>
+                        Track transport, stay, activities
+                        and meals with a clear trip
+                        cost breakdown.
+                    </p>
+
+                    <button class="feature-link">
+                        View budget →
+                    </button>
+
+                </article>
+
+
+                <!-- FEATURE 4 -->
+
+                <article class="feature-card">
+
+                    <div class="feature-icon">
+                        ↗
+                    </div>
+
+                    <span class="feature-number">
+                        04
+                    </span>
+
+                    <h3>
+                        Share Your Journey
+                    </h3>
+
+                    <p>
+                        Share your itinerary with friends
+                        or publish a read-only trip for
+                        others to explore.
+                    </p>
+
+                    <button class="feature-link">
+                        Share trip →
+                    </button>
+
+                </article>
+
+            </div>
+
+        </section>
+
+
+
+        <!-- =====================================
+             SAFETY SECTION
+        ====================================== -->
+
+        <section
+            class="safety-section"
+            id="safety"
+        >
+
+
+            <div class="safety-content">
+
+
+                <span class="section-label">
+                    TRAVEL WITH CONFIDENCE
+                </span>
+
+
+                <h2>
+
+                    Your journey doesn't
+
+                    <span>
+                        stop at planning.
+                    </span>
+
+                </h2>
+
+
+                <p>
+
+                    Stay prepared with an emergency center,
+                    important travel documents, trusted
+                    contacts and an offline travel pack.
+
+                </p>
+
+
+                <div class="safety-list">
+
+
+                    <div class="safety-item">
+
+                        <span class="safety-icon">
+                            🚨
+                        </span>
+
+                        <div>
+
+                            <strong>
+                                Emergency Center
+                            </strong>
+
+                            <small>
+                                Quick access to important safety information
+                            </small>
+
+                        </div>
+
+                    </div>
+
+
+                    <div class="safety-item">
+
+                        <span class="safety-icon">
+                            🛂
+                        </span>
+
+                        <div>
+
+                            <strong>
+                                Travel Documents
+                            </strong>
+
+                            <small>
+                                Keep passport and document reminders organized
+                            </small>
+
+                        </div>
+
+                    </div>
+
+
+                    <div class="safety-item">
+
+                        <span class="safety-icon">
+                            📡
+                        </span>
+
+                        <div>
+
+                            <strong>
+                                Offline Travel Pack
+                            </strong>
+
+                            <small>
+                                Access saved trip information without internet
+                            </small>
+
+                        </div>
+
+                    </div>
+
+
+                    <div class="safety-item">
+
+                        <span class="safety-icon">
+                            👨‍👩‍👧
+                        </span>
+
+                        <div>
+
+                            <strong>
+                                Emergency Contacts
+                            </strong>
+
+                            <small>
+                                Keep trusted contacts ready during your journey
+                            </small>
+
+                        </div>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+
+            <!-- SAFETY CARD -->
+
+            <div class="safety-card">
+
+                <div class="card-glow"></div>
+
+
+                <span class="tiny-label">
+                    TRAVEL MODE
+                </span>
+
+
+                <h3>
+                    How are you travelling?
+                </h3>
+
+
+                <p>
+                    Choose your transport to personalize
+                    your journey.
+                </p>
+
+
+                <div class="travel-modes">
+
+
+                    <button
+                        class="travel-mode active"
+                        data-mode="Flight"
+                    >
+
+                        <span class="mode-icon">
+                            ✈
+                        </span>
+
+                        <span>
+                            Flight
+                        </span>
+
+                    </button>
+
+
+                    <button
+                        class="travel-mode"
+                        data-mode="Bus"
+                    >
+
+                        <span class="mode-icon">
+                            🚌
+                        </span>
+
+                        <span>
+                            Bus
+                        </span>
+
+                    </button>
+
+
+                    <button
+                        class="travel-mode"
+                        data-mode="Train"
+                    >
+
+                        <span class="mode-icon">
+                            🚆
+                        </span>
+
+                        <span>
+                            Train
+                        </span>
+
+                    </button>
+
+
+                    <button
+                        class="travel-mode"
+                        data-mode="Car"
+                    >
+
+                        <span class="mode-icon">
+                            🚗
+                        </span>
+
+                        <span>
+                            Car
+                        </span>
+
+                    </button>
+
+                </div>
+
+
+                <div class="offline-note">
+
+                    <span>
+                        ●
+                    </span>
+
+                    Offline-ready travel information
+
+                </div>
+
+            </div>
+
+        </section>
+
+
+
+        <!-- =====================================
+             DISCOVER SECTION
+        ====================================== -->
+
+        <section
+            class="section"
+            id="discover"
+        >
+
+
+            <div class="section-heading">
+
+                <span class="section-label">
+                    GET INSPIRED
+                </span>
+
+                <h2>
+
+                    Where will you go
+
+                    <span>
+                        next?
+                    </span>
+
+                </h2>
+
+                <p>
+                    Discover destinations and build the
+                    journey that feels right for you.
+                </p>
+
+            </div>
+
+
+            <div class="destination-grid">
+
+
+                <!-- PARIS -->
+
+                <article class="destination-card">
+
+                    <div class="destination-image paris">
+
+                        <div class="destination-overlay"></div>
+
+                        <span>
+                            PARIS
+                        </span>
+
+                    </div>
+
+
+                    <div class="destination-info">
+
+                        <strong>
+                            Paris, France
+                        </strong>
+
+                        <span>
+                            Culture · Food · History
+                        </span>
+
+                    </div>
+
+                </article>
+
+
+                <!-- TOKYO -->
+
+                <article class="destination-card">
+
+                    <div class="destination-image tokyo">
+
+                        <div class="destination-overlay"></div>
+
+                        <span>
+                            TOKYO
+                        </span>
+
+                    </div>
+
+
+                    <div class="destination-info">
+
+                        <strong>
+                            Tokyo, Japan
+                        </strong>
+
+                        <span>
+                            Technology · Food · Culture
+                        </span>
+
+                    </div>
+
+                </article>
+
+
+              <!-- BALI -->
+                <article class="destination-card">
+
+                    <div class="destination-image bali">
+                        <div class="destination-overlay"></div>
+
+                        <span>BALI</span>
+                    </div>
+
+                    <div class="destination-info">
+
+                        <strong>
+                            Bali, Indonesia
+                        </strong>
+
+                        <span>
+                            Beaches · Nature · Adventure
+                        </span>
+
+                    </div>
+
+                </article>
+
+
+                <!-- DUBAI -->
+                <article class="destination-card">
+
+                    <div class="destination-image dubai">
+                        <div class="destination-overlay"></div>
+
+                        <span>DUBAI</span>
+                    </div>
+
+                    <div class="destination-info">
+
+                        <strong>
+                            Dubai, UAE
+                        </strong>
+
+                        <span>
+                            Luxury · Shopping · Adventure
+                        </span>
+
+                    </div>
+
+                </article>
+
+            </div>
+
+        </section>
+
+    </main>
+
+
+    <!-- =========================================
+         FOOTER
+    ========================================== -->
+
+    <footer class="footer">
+
+        <div class="brand">
+            <span class="brand-logo">✦</span>
+
+            <span class="brand-name">
+                Globe<span>Trotter</span>
+            </span>
+        </div>
+
+        <p>
+            Personalized travel planning made simple.
+        </p>
+
+        <span>
+            © 2026 GlobeTrotter
+        </span>
+
+    </footer>
+
+
+    <!-- IMPORTANT: JavaScript -->
+    <script src="script.js"></script>
+
+</body>
+</html>
